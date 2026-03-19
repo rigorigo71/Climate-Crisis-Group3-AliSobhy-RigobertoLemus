@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Effects of AI Data Centers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --red:#c0392b; --yellow:#e8b400; --black:#111; --white:#f2ede4; --nav-h:58px; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Barlow Condensed',sans-serif; background:var(--black); color:var(--white); font-size:17px; line-height:1.6; }
+
+    nav { position:sticky; top:0; z-index:200; height:var(--nav-h); background:var(--red); border-bottom:3px solid var(--yellow); display:flex; align-items:center; justify-content:space-between; padding:0 1.5rem; }
+    .nav-logo { font-family:'Bebas Neue',sans-serif; font-size:1.5rem; color:var(--white); text-decoration:none; letter-spacing:.06em; }
+    .hamburger { display:flex; flex-direction:column; gap:5px; cursor:pointer; padding:6px; background:none; border:none; }
+    .hamburger span { display:block; width:26px; height:3px; background:var(--white); transition:transform .3s,opacity .3s; }
+    .hamburger.open span:nth-child(1) { transform:translateY(8px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity:0; }
+    .hamburger.open span:nth-child(3) { transform:translateY(-8px) rotate(-45deg); }
+    .dropdown { display:none; position:absolute; top:var(--nav-h); right:0; background:var(--black); border-left:4px solid var(--red); border-bottom:4px solid var(--red); min-width:220px; }
+    .dropdown.open { display:block; }
+    .dropdown a { display:block; padding:.85rem 1.5rem; color:var(--white); text-decoration:none; font-family:'Bebas Neue',sans-serif; font-size:1.2rem; letter-spacing:.1em; border-bottom:1px solid #222; transition:background .15s,color .15s; }
+    .dropdown a:hover { background:var(--red); color:var(--yellow); }
+
+    #home { padding:5rem 1.5rem 4rem; text-align:center; border-bottom:4px solid var(--red); max-width:100%; }
+    h1 { font-family:'Bebas Neue',sans-serif; font-size:clamp(3rem,10vw,6rem); letter-spacing:.06em; line-height:1; color:var(--white); }
+    h1 span { color:var(--red); }
+    .hero-sub { font-size:1.1rem; color:#aaa; margin-top:1rem; font-weight:400; letter-spacing:.05em; text-transform:uppercase; }
+
+    section { padding:3.5rem 1.5rem; max-width:800px; margin:0 auto; border-bottom:2px solid #222; }
+    h2 { font-family:'Bebas Neue',sans-serif; font-size:2.4rem; letter-spacing:.08em; color:var(--yellow); margin-bottom:1rem; }
+    p { color:#ccc; font-size:1rem; margin-bottom:1rem; }
+    .img-placeholder { width:100%; height:180px; background:#1e1e1e; border:2px dashed var(--red); display:flex; align-items:center; justify-content:center; color:#555; font-size:.85rem; letter-spacing:.1em; text-transform:uppercase; margin:1.5rem 0; }
+
+    #sources ul { list-style:none; }
+    #sources ul li { padding:.4rem 0; color:#aaa; font-size:.95rem; border-bottom:1px solid #222; }
+    #sources ul li::before { content:"— "; color:var(--red); }
+
+    footer { background:var(--red); border-top:3px solid var(--yellow); text-align:center; padding:1.5rem; font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:.1em; color:var(--white); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="#home">AI Data Centers</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="dropdown" id="dropdown">
+      <a href="#locations">Locations</a>
+      <a href="#effects">Effects</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#help">How Can You Help</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <h1>Effects of <span>AI</span><br>Data Centers</h1>
+    <p class="hero-sub">The hidden cost of artificial intelligence</p>
+  </section>
+
+  <section id="locations">
+    <h2>Locations</h2>
+    <p>AI data centers are sprawling across the globe — concentrated in the U.S., Europe, and Asia. Their placement is often dictated by cheap land and power, not by proximity to the communities they affect.</p>
+    <div class="img-placeholder">[ Map / Image ]</div>
+    <p>States like Virginia, Texas, and Iowa host hundreds of facilities, drawing enormous resources from local grids and water supplies.</p>
+  </section>
+
+  <section id="effects">
+    <h2>Effects</h2>
+    <p>Data centers consume staggering amounts of electricity and water. A single large facility can use millions of gallons of water per day for cooling.</p>
+    <div class="img-placeholder">[ Graph / Chart ]</div>
+    <p>Carbon emissions, heat pollution, and strain on local power infrastructure are all documented side effects of large-scale AI computing.</p>
+  </section>
+
+  <section id="solutions">
+    <h2>Solutions</h2>
+    <p>Renewable energy transitions, improved cooling technology, and stricter regulation are among the most discussed solutions to the environmental burden of data centers.</p>
+    <p>Some companies are experimenting with underwater data centers and waste heat recovery systems to reduce their footprint.</p>
+  </section>
+
+  <section id="help">
+    <h2>How Can You Help</h2>
+    <p>Reduce unnecessary AI usage. Support legislation requiring tech companies to disclose energy and water consumption. Advocate for renewable energy mandates.</p>
+    <p>Stay informed, vote, and hold companies accountable for the environmental cost of their products.</p>
+  </section>
+
+  <section id="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Source One — Author, Publication, Year</li>
+      <li>Source Two — Author, Publication, Year</li>
+      <li>Source Three — Author, Publication, Year</li>
+      <li>Source Four — Author, Publication, Year</li>
+    </ul>
+  </section>
+
+  <footer>Effects of AI Data Centers &mdash; Class Assignment &copy; 2026</footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('dropdown');
+    btn.addEventListener('click', () => { btn.classList.toggle('open'); menu.classList.toggle('open'); });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { btn.classList.remove('open'); menu.classList.remove('open'); }));
+  </script>
+</body>
+</html>
